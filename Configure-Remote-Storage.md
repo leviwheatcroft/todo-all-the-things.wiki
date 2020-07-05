@@ -18,4 +18,4 @@ This must be unique amongst all dropbox apps, so "todo" won't work, maybe "compa
 4. Choose the Dropbox account that will own your app
 You might only have 1 account?
 
-Finally, on the next page you can click "Show" to see & copy the API Key. You can navigate back here later to see the key.
+Finally, on the next page you need to "generate an access token". You won't be able to view the generated token again later so save a copy of it.
